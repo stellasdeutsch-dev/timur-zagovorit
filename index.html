@@ -1,0 +1,961 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>Турецкий понимаешь? Пора отвечать: четыре приема | Alterna Turkish</title>
+<meta name="description" content="Четыре приема из рилса Тимура, чтобы турецкий зазвучал вслух: зеркало, мысленный ответ, домашние дела и лента.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:url" content="https://stellasdeutsch-dev.github.io/timur-zagovorit/">
+<meta property="og:title" content="Турецкий понимаешь? Пора отвечать">
+<meta property="og:description" content="Четыре приема из рилса Тимура, чтобы турецкий зазвучал вслух: зеркало, мысленный ответ, домашние дела и лента.">
+<meta property="og:image" content="https://stellasdeutsch-dev.github.io/timur-zagovorit/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&family=Caveat:wght@600;700&display=swap">
+<style>
+/* ============ TOKENS ============ */
+:root{
+  color-scheme: light;
+  --page:#ffffff;
+  --panel:#f2f2f4;
+  --panel-2:#f8f8f9;
+  --card:#ffffff;
+  --ink:#0b0c0e;
+  --ink-2:#33373f;
+  --muted:#6b7078;
+  --faint:#9aa0a8;
+  --line:#e6e7ea;
+  --line-2:#d8dade;
+  --blue:#1d6df5;
+  --blue-d:#1454ce;
+  --blue-soft:#e8f0ff;
+  --navy:#0f1421;
+  --yellow:#ffe873;
+  --yellow-d:#f2d34a;
+  --green:#12a06a;
+  --green-soft:#e4f6ee;
+  --red:#e0484d;
+  --red-soft:#fdecec;
+  --violet:#7a5af8;
+  --violet-soft:#efeaff;
+  --orange:#f2a024;
+  --orange-soft:#fdf0dc;
+
+  --r-xl:28px; --r-lg:20px; --r-md:14px; --r-sm:10px;
+  --sh-sm:0 1px 2px rgba(16,18,22,.05), 0 1px 1px rgba(16,18,22,.03);
+  --sh-md:0 4px 14px rgba(16,18,22,.07), 0 1px 3px rgba(16,18,22,.04);
+  --sh-lg:0 14px 40px rgba(16,18,22,.10), 0 3px 10px rgba(16,18,22,.05);
+  --sh-float:0 18px 44px rgba(16,18,22,.14), 0 4px 12px rgba(16,18,22,.06);
+
+  --sans:'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --mono:'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --hand:'Caveat', 'Bradley Hand', cursive;
+}
+
+*,*::before,*::after{box-sizing:border-box;}
+body{
+  margin:0;
+  background:var(--page);
+  color:var(--ink);
+  font-family:var(--sans);
+  font-size:16px;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img,video{max-width:100%;display:block;}
+a{color:inherit;}
+button{font:inherit;color:inherit;}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:6px;}
+
+/* ============ LAYOUT ============ */
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 16px;}
+.sec{padding:14px 0;}
+.panel{
+  background:var(--panel);
+  border-radius:var(--r-xl);
+  padding:44px 14px;
+  position:relative;
+  overflow:hidden;
+}
+.inner{width:100%;max-width:940px;margin:0 auto;}
+
+@media (min-width:760px){
+  .wrap{padding:0 28px;}
+  .sec{padding:22px 0;}
+  .panel{padding:76px 40px;border-radius:34px;}
+}
+
+/* ============ TYPE ============ */
+h1,h2,h3,h4{margin:0;font-weight:800;letter-spacing:-.035em;line-height:1.04;text-wrap:balance;}
+h1{font-size:clamp(38px,10.4vw,84px);}
+h2{font-size:clamp(28px,7.4vw,54px);}
+h3{font-size:clamp(20px,4.6vw,27px);letter-spacing:-.028em;line-height:1.18;}
+h4{font-size:17px;letter-spacing:-.02em;line-height:1.3;}
+p{margin:0;}
+.lede{color:var(--muted);font-size:clamp(15px,3.9vw,19px);line-height:1.62;max-width:60ch;}
+.thin{font-weight:800;color:var(--faint);}
+.center{text-align:center;}
+.center .lede{margin-left:auto;margin-right:auto;}
+
+.eyebrow{
+  display:inline-flex;align-items:center;gap:7px;
+  background:var(--card);border:1px solid var(--line);
+  border-radius:999px;padding:7px 15px;
+  font-size:12.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;
+  color:var(--ink-2);box-shadow:var(--sh-sm);
+}
+.eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--blue);}
+
+.stack{display:flex;flex-direction:column;gap:16px;}
+.stack-lg{display:flex;flex-direction:column;gap:26px;}
+.center .eyebrow{align-self:center;}
+.center.stack,.center.stack-lg{align-items:center;}
+
+/* ============ BUTTONS ============ */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  border:0;border-radius:999px;padding:15px 26px;
+  font-size:15.5px;font-weight:700;letter-spacing:-.01em;
+  cursor:pointer;text-decoration:none;
+  transition:transform .18s cubic-bezier(.2,.8,.3,1), background-color .18s, box-shadow .18s;
+}
+.btn:active{transform:scale(.97);}
+.btn-blue{background:var(--blue);color:#fff;box-shadow:0 8px 20px rgba(29,109,245,.28);}
+.btn-blue:hover{background:var(--blue-d);box-shadow:0 10px 26px rgba(29,109,245,.34);}
+.btn-navy{background:var(--navy);color:#fff;}
+.btn-navy:hover{background:#1c2437;}
+.btn-ghost{background:var(--card);color:var(--ink);border:1px solid var(--line-2);box-shadow:var(--sh-sm);}
+.btn-ghost:hover{border-color:var(--faint);}
+.btn-lg{padding:18px 34px;font-size:16.5px;}
+.btn-sm{padding:10px 18px;font-size:14px;}
+.btn-row{display:flex;flex-wrap:wrap;gap:11px;}
+.center .btn-row{justify-content:center;}
+
+/* ============ NAV ============ */
+.nav{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.86);
+  backdrop-filter:saturate(1.5) blur(14px);
+  -webkit-backdrop-filter:saturate(1.5) blur(14px);
+  border-bottom:1px solid transparent;
+  transition:border-color .25s;
+}
+.nav.stuck{border-bottom-color:var(--line);}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:14px;height:62px;}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.03em;font-size:18px;text-decoration:none;}
+.mark{width:28px;height:28px;flex:none;}
+.nav-links{display:none;gap:26px;font-size:14.5px;font-weight:600;color:var(--ink-2);}
+.nav-links a{text-decoration:none;transition:color .16s;}
+.nav-links a:hover{color:var(--blue);}
+@media (min-width:900px){.nav-links{display:flex;}.nav-in{height:74px;}}
+
+/* ============ HERO ============ */
+.hero{
+  background:var(--panel-2);
+  border-radius:var(--r-xl);
+  padding:42px 16px 46px;
+  position:relative;overflow:hidden;
+  border:1px solid var(--line);
+}
+.hero::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:radial-gradient(circle at 1px 1px, rgba(11,12,14,.055) 1px, transparent 0);
+  background-size:22px 22px;
+  -webkit-mask-image:radial-gradient(120% 90% at 50% 30%, #000 20%, transparent 78%);
+  mask-image:radial-gradient(120% 90% at 50% 30%, #000 20%, transparent 78%);
+}
+.hero-in{position:relative;z-index:2;max-width:820px;margin:0 auto;text-align:center;}
+.logo-tile{
+  width:64px;height:64px;border-radius:19px;background:var(--card);
+  box-shadow:var(--sh-float);display:grid;place-items:center;margin:0 auto 26px;
+}
+.logo-tile svg{width:32px;height:32px;}
+.hero h1{margin-bottom:18px;}
+.hero h1 .l{display:block;}
+.hero .lede{margin:0 auto 26px;}
+@media (min-width:760px){.hero{padding:66px 40px 74px;border-radius:34px;}}
+@media (min-width:1040px){.hero{padding:84px 40px 96px;}}
+
+/* floating cards */
+.floats{position:relative;z-index:3;margin-top:34px;display:grid;grid-template-columns:1fr 1fr;gap:11px;}
+.float{
+  background:var(--card);border-radius:var(--r-md);
+  box-shadow:var(--sh-float);padding:13px 14px;text-align:left;
+}
+.float .fl-lab{font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);margin-bottom:6px;}
+.float .fl-mono{font-family:var(--mono);font-size:13px;font-weight:600;line-height:1.5;}
+.note{
+  background:var(--yellow);border-radius:4px;padding:16px 15px 18px;
+  box-shadow:var(--sh-float);transform:rotate(-2.4deg);
+  font-family:var(--hand);font-size:20px;line-height:1.24;color:#3d3410;position:relative;
+}
+.note::after{content:"";position:absolute;top:-6px;left:50%;width:12px;height:12px;border-radius:50%;background:#e05252;box-shadow:0 2px 4px rgba(0,0,0,.25);transform:translateX(-50%);}
+.grid-2 .float:nth-child(1){grid-column:1/-1;}
+
+@media (min-width:1040px){
+  .floats{position:absolute;inset:0;margin:0;display:block;pointer-events:none;}
+  .floats > *{position:absolute;width:auto;pointer-events:auto;}
+  .f-note{width:206px;top:8%;left:-6px;}
+  .f-forms{width:190px;bottom:12%;left:12px;}
+  .f-perf{width:214px;top:11%;right:-4px;}
+  .f-akk{width:180px;bottom:15%;right:16px;}
+}
+
+/* hero load choreography */
+.anim .fx-run{animation:rise .72s cubic-bezier(.16,.84,.3,1) forwards;}
+@keyframes rise{to{opacity:1;transform:translateY(0);}}
+.anim .fxd-run{animation:drop .82s cubic-bezier(.18,.9,.28,1) forwards;}
+@keyframes drop{to{opacity:1;transform:translateY(0) rotate(var(--rot,0deg)) scale(1);}}
+.f-note{--rot:-2.4deg;}
+.f-forms{--rot:1.8deg;}
+.f-perf{--rot:2.2deg;}
+.f-akk{--rot:-1.6deg;}
+@media (min-width:1040px){
+  .bob{animation:bob 7s ease-in-out infinite;}
+  .bob2{animation:bob 8.4s ease-in-out .9s infinite;}
+  @keyframes bob{0%,100%{translate:0 0;}50%{translate:0 -11px;}}
+}
+
+/* ============ SCROLL REVEAL ============ */
+.mo .rv{opacity:0;transform:translateY(24px);transition:opacity .74s cubic-bezier(.16,.84,.3,1),transform .74s cubic-bezier(.16,.84,.3,1);transition-delay:calc(var(--i,0)*95ms);}
+.rv.in{opacity:1;transform:none;}
+
+/* ============ CARDS ============ */
+.card{background:var(--card);border-radius:var(--r-lg);padding:22px;box-shadow:var(--sh-sm);border:1px solid var(--line);}
+.grid{display:grid;gap:12px;}
+@media (min-width:700px){.grid.g2{grid-template-columns:1fr 1fr;}.grid.g3{grid-template-columns:repeat(3,1fr);}}
+
+/* story */
+.story{font-size:clamp(16px,4.2vw,18.5px);line-height:1.72;color:var(--ink-2);display:flex;flex-direction:column;gap:15px;max-width:56ch;}
+.story .beat{font-weight:800;color:var(--ink);}
+.story .de{font-family:var(--mono);font-size:.92em;font-weight:600;background:var(--panel);padding:1px 6px;border-radius:5px;}
+
+/* ============ BUILDER ============ */
+.builder{background:var(--card);border-radius:var(--r-lg);border:1px solid var(--line);box-shadow:var(--sh-md);overflow:hidden;}
+.b-tabs{display:flex;overflow-x:auto;border-bottom:1px solid var(--line);scrollbar-width:none;}
+.b-tabs::-webkit-scrollbar{display:none;}
+.b-tab{flex:1 0 auto;background:transparent;border:0;padding:15px 16px;font-size:13px;font-weight:700;color:var(--faint);cursor:pointer;white-space:nowrap;position:relative;transition:color .2s,background .2s;}
+.b-tab.on{color:var(--ink);background:var(--panel-2);}
+.b-tab.on::after{content:"";position:absolute;left:16px;right:16px;bottom:-1px;height:2.5px;border-radius:2px;background:var(--blue);}
+.b-body{padding:26px 14px 22px;}
+@media (min-width:700px){.b-body{padding:36px 32px 28px;}}
+
+.b-goal{text-align:center;font-size:14px;color:var(--muted);margin-bottom:22px;}
+.b-goal b{color:var(--ink);font-weight:700;}
+.b-rail{
+  display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-end;gap:8px;
+  min-height:96px;padding:16px 6px;background:var(--panel-2);border-radius:var(--r-md);border:1px dashed var(--line-2);
+}
+.slot{display:flex;flex-direction:column;align-items:center;gap:6px;opacity:0;transform:translateY(14px) scale(.9);transition:opacity .42s cubic-bezier(.16,.84,.3,1),transform .42s cubic-bezier(.16,.84,.3,1);}
+.slot.on{opacity:1;transform:none;}
+.slot.act .word{box-shadow:0 0 0 3px rgba(29,109,245,.18),var(--sh-md);border-color:var(--blue);}
+.word{
+  font-family:var(--mono);font-size:15px;font-weight:600;
+  background:var(--card);border:1.5px solid var(--line-2);border-radius:10px;padding:9px 12px;
+  box-shadow:var(--sh-sm);transition:box-shadow .3s,border-color .3s,background .3s;white-space:nowrap;
+}
+.word.v{background:var(--violet-soft);border-color:#d5cbff;color:#3d2f92;}
+.word.k{background:var(--blue-soft);border-color:#c5daff;color:#0f4bb3;}
+.word.g{background:var(--green-soft);border-color:#bfe6d5;color:#0b6a47;}
+.slot .tag{font-size:10px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--faint);white-space:nowrap;}
+.slot.act .tag{color:var(--blue);}
+
+.b-note{
+  margin-top:18px;min-height:76px;background:var(--panel);border-radius:var(--r-md);padding:15px 16px;
+  font-size:14.5px;line-height:1.6;color:var(--ink-2);
+}
+.b-note strong{color:var(--ink);}
+.b-note.flash{animation:flash .5s ease;}
+@keyframes flash{0%{background:var(--blue-soft);}100%{background:var(--panel);}}
+
+.b-ctrl{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:18px;}
+.dots{display:flex;gap:6px;}
+.dots i{width:7px;height:7px;border-radius:50%;background:var(--line-2);transition:background .3s,width .3s;}
+.dots i.on{background:var(--blue);width:20px;border-radius:4px;}
+.b-btns{display:flex;gap:8px;}
+.icb{
+  width:42px;height:42px;border-radius:50%;border:1px solid var(--line-2);background:var(--card);
+  display:grid;place-items:center;cursor:pointer;box-shadow:var(--sh-sm);
+  transition:transform .16s,border-color .2s,opacity .2s;
+}
+.icb:hover{border-color:var(--faint);}
+.icb:active{transform:scale(.93);}
+.icb[disabled]{opacity:.35;cursor:default;}
+.icb svg{width:17px;height:17px;}
+.icb.pri{background:var(--blue);border-color:var(--blue);color:#fff;box-shadow:0 6px 16px rgba(29,109,245,.3);}
+.icb.pri:hover{background:var(--blue-d);}
+
+.b-final{
+  margin-top:16px;text-align:center;font-family:var(--mono);font-size:15px;font-weight:600;
+  opacity:0;transform:translateY(8px);transition:opacity .5s,transform .5s;
+}
+.b-final.on{opacity:1;transform:none;}
+.b-final .ru{display:block;font-family:var(--sans);font-size:13.5px;font-weight:500;color:var(--muted);margin-top:5px;}
+
+/* ============ AD ============ */
+.ad{background:var(--navy);color:#fff;border-radius:var(--r-xl);padding:44px 16px;position:relative;overflow:hidden;}
+.ad::before{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+  background:radial-gradient(70% 44% at 50% -8%, rgba(29,109,245,.42), transparent 70%);
+}
+.ad > *{position:relative;z-index:2;}
+.ad h2{color:#fff;}
+.ad .lede{color:#a3abbd;}
+.ad .eyebrow{background:rgba(255,255,255,.09);border-color:rgba(255,255,255,.16);color:#dfe4ee;box-shadow:none;}
+.ad .story{color:#c2c9d8;}
+.ad .story .beat{color:#fff;}
+.ad .story .de{background:rgba(255,255,255,.1);color:#dfe4ee;}
+@media (min-width:760px){.ad{padding:78px 40px;border-radius:34px;}}
+
+.pains{display:flex;flex-direction:column;gap:9px;}
+.pain{
+  display:flex;gap:12px;align-items:flex-start;
+  background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.1);
+  border-radius:13px;padding:14px 15px;font-size:14.8px;line-height:1.55;color:#c9d0de;
+}
+.pain b{color:#fff;font-weight:700;}
+.pain .x{width:20px;height:20px;flex:none;margin-top:2px;color:#ff7a7f;}
+
+.shots{display:flex;gap:12px;overflow-x:auto;padding:4px 16px 16px;margin:0 -16px;scroll-snap-type:x mandatory;scrollbar-width:none;}
+.shots::-webkit-scrollbar{display:none;}
+.shot{flex:0 0 84%;max-width:520px;scroll-snap-align:center;background:#fff;border-radius:var(--r-md);overflow:hidden;box-shadow:var(--sh-lg);}
+.shot img{width:100%;height:auto;}
+.shot .cap{padding:12px 14px 14px;background:#fff;color:var(--ink);}
+.shot .cap b{display:block;font-size:14.5px;font-weight:800;letter-spacing:-.02em;}
+.shot .cap span{font-size:13px;color:var(--muted);}
+@media (min-width:760px){.shots{padding:4px 40px 18px;margin:0 -40px;}.shot{flex:0 0 62%;}}
+@media (min-width:1100px){.shot{flex:0 0 46%;}}
+.swipe-hint{display:flex;align-items:center;gap:7px;justify-content:center;font-size:12px;font-weight:600;color:#78819a;letter-spacing:.03em;}
+
+.vid{border-radius:var(--r-md);overflow:hidden;box-shadow:var(--sh-lg);background:#fff;}
+.vid video{width:100%;height:auto;display:block;}
+
+.feats{display:grid;gap:10px;}
+@media (min-width:700px){.feats{grid-template-columns:1fr 1fr;}}
+.feat{display:flex;gap:12px;align-items:flex-start;background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.1);border-radius:13px;padding:15px 16px;}
+.feat .c{width:22px;height:22px;flex:none;margin-top:1px;color:#5fd1a0;}
+.feat b{display:block;font-size:14.8px;font-weight:800;letter-spacing:-.02em;color:#fff;margin-bottom:2px;}
+.feat span{font-size:13.6px;line-height:1.5;color:#a8b0c2;}
+
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+@media (min-width:700px){.stats{grid-template-columns:repeat(4,1fr);}}
+.stat{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.1);border-radius:13px;padding:17px 15px;text-align:center;}
+.stat .v{font-size:clamp(25px,7vw,34px);font-weight:800;letter-spacing:-.04em;font-variant-numeric:tabular-nums;line-height:1;}
+.stat .l{font-size:12.3px;color:#98a1b4;margin-top:6px;line-height:1.35;}
+
+.price{background:#fff;color:var(--ink);border-radius:var(--r-lg);padding:26px 20px 24px;box-shadow:var(--sh-lg);}
+.price-rows{display:flex;flex-direction:column;gap:8px;margin:18px 0;}
+.prow{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 15px;border:1px solid var(--line);border-radius:12px;font-size:14.5px;}
+.prow b{font-weight:700;}
+.prow .amt{font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:-.02em;white-space:nowrap;}
+.prow.best{border-color:var(--blue);background:var(--blue-soft);}
+.prow.best .amt{color:var(--blue);}
+.prow .old{color:var(--faint);text-decoration:line-through;font-weight:600;margin-right:6px;}
+.badge{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:var(--blue);color:#fff;padding:3px 8px;border-radius:999px;margin-left:8px;vertical-align:2px;}
+.gift{display:flex;gap:10px;align-items:center;background:var(--yellow);border-radius:12px;padding:12px 14px;font-size:14px;font-weight:600;color:#3d3410;}
+.price .btn{width:100%;margin-top:16px;}
+.fine{font-size:12.5px;color:var(--faint);text-align:center;margin-top:11px;line-height:1.5;}
+
+.kicker{font-family:var(--mono);font-size:clamp(15px,4vw,19px);font-weight:600;color:#fff;text-align:center;line-height:1.6;}
+.kicker span{color:#7fa8ff;}
+
+/* ============ REVIEWS (ad block) ============ */
+.revs{display:grid;gap:11px;}
+@media (min-width:900px){.revs{grid-template-columns:repeat(3,1fr);align-items:start;}}
+.revcard{border-radius:14px;overflow:hidden;box-shadow:var(--sh-lg);background:#17212b;}
+.revcard img{display:block;width:100%;height:auto;}
+
+/* ============ FOOTER ============ */
+.foot{padding:34px 0 46px;text-align:center;color:var(--faint);font-size:13.5px;line-height:1.7;}
+.foot a{color:var(--ink-2);font-weight:600;text-decoration:none;}
+.foot a:hover{color:var(--blue);}
+
+/* ============ REDUCED MOTION ============ */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important;}
+  .rv{opacity:1;transform:none;}
+}
+
+/* ===== страница с четырьмя приемами ===== */
+html{-webkit-text-size-adjust:100%;}
+[id]{scroll-margin-top:72px;}
+p,h1,h2,h3,h4,b,span,summary{overflow-wrap:break-word;}
+.panel{padding:34px 12px 12px;}
+@media (min-width:760px){.panel{padding:64px 36px 36px;}.inner.wide{max-width:1040px;}}
+.btn{text-align:center;line-height:1.2;min-height:46px;}
+.btn svg{width:17px;height:17px;flex:none;transition:transform .2s;}
+.btn:hover svg{transform:translateX(3px);}
+.btn.down:hover svg{transform:translateY(3px);}
+.btn-white{background:#fff;color:var(--ink);}
+.btn-white:hover{background:var(--yellow);}
+h1 .w,h2 .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.14em;margin-bottom:-.14em;}
+h1 .w>span,h2 .w>span{display:inline-block;}
+
+/* первый экран */
+.hero{padding:26px 14px 18px;}
+.hero h1{font-size:clamp(37px,10.6vw,80px);margin-bottom:12px;}
+.hero .lede{margin-bottom:18px;}
+.hero .btn-row{justify-content:center;}
+.hero .btn-lg{padding:16px 26px;}
+.talk{position:relative;z-index:3;margin:24px auto 0;max-width:560px;display:grid;grid-template-columns:104px 1fr;gap:12px;align-items:end;text-align:left;}
+.talk .geroy{width:100%;height:auto;display:block;}
+.talk-b{display:flex;flex-direction:column;gap:9px;min-height:188px;justify-content:flex-end;}
+.bub{background:var(--card);border:1px solid var(--line);border-radius:16px 16px 16px 5px;box-shadow:var(--sh-md);padding:10px 14px;font-family:var(--mono);font-size:13.5px;font-weight:600;line-height:1.4;width:fit-content;max-width:100%;}
+.bub.in{border-radius:16px 16px 5px 16px;align-self:flex-end;background:var(--navy);color:#fff;border-color:var(--navy);}
+.bub.me{background:var(--blue);border-color:var(--blue);color:#fff;}
+.bub .ru{display:block;font-family:var(--sans);font-size:12.5px;font-weight:500;color:var(--muted);}
+.typing{display:inline-flex;gap:5px;align-items:center;height:19px;}
+.typing i{width:7px;height:7px;border-radius:50%;background:var(--faint);}
+.tick{display:inline-flex;align-items:center;gap:6px;align-self:flex-end;font-size:12.5px;font-weight:700;color:#0b6a47;background:var(--green-soft);border-radius:999px;padding:4px 11px 4px 8px;}
+.tick svg{width:14px;height:14px;}
+.levels{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.lv{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:10px 13px;box-shadow:var(--sh-sm);font-size:13.5px;font-weight:700;}
+.lv svg{width:18px;height:18px;vertical-align:-4px;margin-right:6px;}
+.lv .bar{display:flex;gap:4px;margin-top:8px;}
+.lv .bar i{flex:1;height:8px;border-radius:4px;background:var(--panel);position:relative;overflow:hidden;}
+.lv .bar i.f::after{content:"";position:absolute;inset:0;background:var(--green);border-radius:4px;}
+.lv .bar i.r::after{content:"";position:absolute;inset:0;background:var(--red);border-radius:4px;}
+.hero .note{display:none;}
+@media (min-width:760px){
+  .talk{grid-template-columns:150px 1fr;gap:20px;margin-top:34px;}
+  .bub{font-size:15px;}
+}
+@media (min-width:1040px){
+  .hero{padding:58px 40px 48px;}
+  .hero .note{display:block;position:absolute;width:190px;z-index:3;}
+  .n1{left:26px;top:58%;--rot:-4deg;}
+  .n2{right:26px;top:50%;--rot:3.4deg;transform:rotate(3.4deg)!important;}
+}
+
+/* четыре приема */
+.four{display:grid;gap:12px;margin-top:22px;}
+@media (min-width:760px){.four{grid-template-columns:1fr 1fr;gap:16px;margin-top:38px;}}
+.trick{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--sh-sm);padding:16px 14px 14px;display:flex;flex-direction:column;gap:12px;transition:box-shadow .25s,border-color .25s;}
+.trick:hover{box-shadow:var(--sh-md);border-color:var(--line-2);}
+@media (min-width:860px){.trick{padding:24px;}}
+.t-head{display:flex;gap:12px;align-items:center;}
+.t-ic{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;flex:none;background:var(--blue-soft);color:var(--blue);}
+.t-ic svg{width:23px;height:23px;}
+.trick:nth-child(2) .t-ic{background:var(--violet-soft);color:var(--violet);}
+.trick:nth-child(3) .t-ic{background:var(--green-soft);color:var(--green);}
+.trick:nth-child(4) .t-ic{background:var(--orange-soft);color:#b06d05;}
+.t-head h3{font-size:21px;}
+.trick p.why{font-size:14.6px;line-height:1.5;color:var(--ink-2);margin-top:auto;}
+.trick p.why b{color:var(--ink);}
+.stage{border-radius:var(--r-md);background:var(--panel-2);border:1px solid var(--line);padding:12px;position:relative;overflow:hidden;}
+.row{display:grid;grid-template-columns:124px 1fr;gap:12px;align-items:center;}
+.row.flip{grid-template-columns:1fr 112px;}
+@media (min-width:860px){.row{grid-template-columns:170px 1fr;gap:20px;}.row.flip{grid-template-columns:1fr 150px;}.stage{min-height:254px;display:grid;align-items:center;}}
+.mirror{width:100%;height:auto;display:block;}
+.mirror .ring{stroke-dasharray:100;}
+.clock{font-family:var(--mono);font-weight:700;font-size:24px;letter-spacing:-.03em;font-variant-numeric:tabular-nums;display:inline-flex;align-items:center;gap:8px;}
+.clock svg{width:20px;height:20px;}
+.col{display:flex;flex-direction:column;gap:8px;align-items:flex-start;min-width:0;}
+.ph-de{background:var(--card);border:1px solid var(--line-2);border-radius:12px;padding:8px 11px;box-shadow:var(--sh-sm);font-family:var(--mono);font-size:13px;font-weight:600;line-height:1.35;max-width:100%;transition:border-color .2s,background .2s;}
+.ph-de:hover{border-color:var(--blue);background:var(--blue-soft);}
+.ph-de span{display:block;font-family:var(--sans);font-size:12.3px;font-weight:500;color:var(--muted);margin-top:1px;}
+@media (min-width:860px){.ph-de{font-size:14px;padding:10px 13px;}}
+.phone{background:var(--navy);border-radius:20px;padding:5px;width:100%;box-shadow:var(--sh-md);}
+.phone .scr{border-radius:16px;overflow:hidden;position:relative;aspect-ratio:9/15.4;background:#dfeaff;}
+.phone .scr>svg,.feed svg{display:block;width:100%;height:100%;}
+.feed{position:absolute;left:0;top:0;width:100%;height:400%;}
+.feed>svg{height:25%;}
+.room{display:block;width:100%;height:auto;border-radius:10px;}
+.do3{display:grid;gap:7px;margin-top:10px;}
+@media (min-width:860px){.stage.house{align-content:center;}}
+.go{margin:22px auto 10px;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;}
+
+/* реклама */
+.ad{padding:38px 12px 14px;}
+.ad .inner{max-width:980px;}
+@media (min-width:760px){.ad{padding:76px 40px 40px;}}
+.ad .blk{margin-top:44px;}
+@media (min-width:760px){.ad .blk{margin-top:92px;}}
+.ad h2{font-size:clamp(28px,7.6vw,50px);}
+.ad .lede{color:#b6bece;}
+.ad h3{color:#fff;}
+.dim{color:#8f9ab3;}
+.white{background:#fff;color:var(--ink);border-radius:var(--r-lg);box-shadow:var(--sh-lg);}
+.ba{display:grid;gap:14px;margin-top:24px;}
+@media (min-width:760px){.ba{grid-template-columns:1fr 1fr;gap:18px;margin-top:40px;}}
+.bac{padding:16px 14px;display:flex;flex-direction:column;gap:12px;}
+.bac h3{color:var(--ink);font-size:21px;}
+.bac .row{align-items:start;}
+.bac .stage{flex:1;}
+.bac p.say{font-size:15px;line-height:1.5;color:var(--ink-2);}
+@media (min-width:860px){.bac{padding:24px;}}
+.bac.no .clock{color:var(--red);}
+.bac.yes .clock{color:var(--green);}
+.ph-de.end{background:var(--red-soft);border-color:#f4c6c8;color:#96262a;}
+.ph-de.ok{background:var(--green-soft);border-color:#bfe6d5;color:#0b6a47;}
+
+.sticky-m{position:relative;max-width:560px;margin:24px auto 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:14px 130px;align-items:center;}
+.sticky-m .mirror{position:absolute;left:50%;top:50%;width:168px;transform:translate(-50%,-50%);}
+.sticky-m .note{z-index:2;padding:14px 10px 12px;font-size:19px;text-align:center;min-height:104px;min-width:0;margin:0 -8px;}
+.sticky-m .note b{display:block;font-family:var(--sans);font-size:25px;font-weight:800;letter-spacing:-.04em;line-height:1.1;color:#2b2408;font-variant-numeric:tabular-nums;}
+.sticky-m .note:nth-of-type(1){transform:rotate(-4deg);}
+.sticky-m .note:nth-of-type(2){transform:rotate(3deg);}
+.sticky-m .note:nth-of-type(3){transform:rotate(2.6deg);}
+.sticky-m .note:nth-of-type(4){transform:rotate(-3deg);}
+.sticky-m .row-gap{grid-column:1/-1;height:64px;}
+@media (min-width:760px){.sticky-m{gap:18px 230px;max-width:760px;}.sticky-m .mirror{width:270px;}.sticky-m .note{font-size:24px;padding:22px 16px;}.sticky-m .note b{font-size:38px;}.sticky-m .row-gap{height:90px;}}
+
+.duo{display:grid;gap:20px;align-items:center;}
+.duo>*{min-width:0;}
+@media (min-width:860px){.duo{grid-template-columns:1fr 1fr;gap:56px;}.duo.rev>:first-child{order:2;}}
+.duo .txt{display:flex;flex-direction:column;gap:14px;}
+.duo h3{font-size:clamp(25px,6.6vw,36px);line-height:1.1;}
+.duo p{font-size:16px;line-height:1.55;color:#c2c9d8;}
+.mock{display:block;width:100%;height:auto;}
+.mock.pad{max-width:290px;margin:0 auto;}
+.mock.tel{max-width:210px;margin:0 auto;}
+@media (min-width:860px){.mock.pad{max-width:390px;}.mock.tel{max-width:280px;}}
+.sit{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;}
+.sit button{border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.07);color:#dfe4ee;border-radius:13px;padding:10px 2px 9px;font-size:12.6px;font-weight:700;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:5px;transition:background .2s,color .2s,transform .2s;min-width:0;}
+.sit button svg{width:22px;height:22px;}
+.sit button:hover{background:rgba(255,255,255,.16);transform:translateY(-2px);}
+.sit button.on{background:var(--yellow);color:#3d3410;border-color:var(--yellow);}
+.sit-out{padding:14px 16px;min-height:78px;}
+.sit-out b{display:block;font-family:var(--mono);font-size:15px;line-height:1.4;}
+.sit-out span{font-size:13.5px;color:var(--muted);}
+.build{display:flex;flex-wrap:wrap;gap:7px;}
+.build .word{font-size:14px;padding:8px 10px;color:var(--ink);}
+.build .word.v{color:#3d2f92;}.build .word.k{color:#0f4bb3;}.build .word.g{color:#0b6a47;}
+.chat{padding:14px;display:flex;flex-direction:column;gap:9px;}
+.chat .bub{box-shadow:none;background:var(--panel);}
+.chat .bub.me{background:var(--blue);color:#fff;align-self:flex-end;border-radius:16px 16px 5px 16px;}
+.chat .bub .ru{font-size:12.3px;}
+.chat-h{display:flex;gap:10px;align-items:center;font-size:14px;font-weight:700;padding-bottom:10px;border-bottom:1px solid var(--line);}
+.chat-h svg{width:30px;height:30px;}
+
+.grow{display:flex;flex-direction:column;align-items:center;gap:8px;margin:20px auto 0;}
+.grow .ph-de{font-size:15px;color:var(--ink);text-align:center;}
+.grow .ph-de em{font-style:normal;background:var(--yellow);border-radius:4px;padding:0 4px;}
+.gv3{display:grid;grid-template-columns:1fr 1fr;gap:18px 14px;margin-top:26px;}
+.gv3 figure{margin:0;display:flex;flex-direction:column;gap:10px;align-items:center;text-align:center;min-width:0;}
+.gv3 figure:first-child{grid-column:1/-1;}
+.gv3 .phone{border-radius:30px;padding:7px;box-shadow:0 0 0 1px rgba(255,255,255,.22),var(--sh-lg);background:#05070c;transition:transform .3s;}
+.gv3 .phone:hover{transform:translateY(-6px);}
+.gv3 figure:first-child .phone{width:248px;border-radius:36px;}
+.gv3 video{display:block;width:100%;height:auto;aspect-ratio:540/1168;border-radius:24px;background:#fff;}
+.gv3 figure:first-child video{border-radius:30px;}
+.gv3 figcaption{font-size:14px;line-height:1.35;color:#c2c9d8;}
+.gv3 figcaption b{color:#fff;display:block;}
+@media (min-width:700px){.gv3{grid-template-columns:1fr 1.22fr 1fr;align-items:center;gap:34px;max-width:860px;margin:40px auto 0;}.gv3 figure:first-child{grid-column:2;grid-row:1;}.gv3 figure:first-child .phone{width:100%;}}
+
+.map{padding:8px;margin-top:22px;overflow:hidden;}
+.map img{display:block;width:100%;height:auto;border-radius:14px;}
+.revs{margin-top:22px;gap:14px;}
+.revcard{background:#fff;color:var(--ink);padding:18px 16px 16px;transition:transform .25s;display:flex;flex-direction:column;gap:14px;border-radius:var(--r-lg);}
+.revcard:hover{transform:translateY(-5px);}
+.revcard p{font-size:16.5px;font-weight:700;line-height:1.4;letter-spacing:-.015em;}
+.revcard img{border-radius:10px;margin-top:auto;}
+.revcard svg{width:26px;height:26px;color:var(--blue);}
+.price{max-width:560px;margin:0 auto;padding:24px 16px 20px;}
+.price h2{color:var(--ink);font-size:clamp(27px,7vw,38px);}
+.prow{transition:transform .2s,border-color .2s;color:inherit;text-decoration:none;}
+.prow:hover{transform:translateX(4px);border-color:var(--blue);}
+.prow small{display:block;font-size:12.8px;font-weight:500;color:var(--muted);}
+.badge{text-transform:none;letter-spacing:0;font-size:12px;}
+.gift svg{flex:none;}
+.faq{max-width:720px;margin:20px auto 0;display:grid;gap:9px;}
+.faq details{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:14px;transition:background .2s;}
+.faq details:hover,.faq details[open]{background:rgba(255,255,255,.11);}
+.faq summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:15px 16px;font-weight:700;font-size:15.5px;line-height:1.35;}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary svg{width:20px;height:20px;flex:none;}
+.faq summary .pl{margin-left:auto;transition:transform .3s;color:#8f9ab3;}
+.faq details[open] .pl{transform:rotate(45deg);}
+.faq p{padding:0 16px 16px 48px;font-size:14.8px;line-height:1.55;color:#c2c9d8;}
+.faq a{color:#9dbcff;text-decoration:none;font-weight:700;}
+.faq a:hover{color:var(--yellow);}
+.fin{display:grid;gap:18px;justify-items:center;text-align:center;padding-bottom:26px;}
+.fin .mirror{width:190px;}
+@media (min-width:760px){.fin .mirror{width:250px;}}
+.foot{padding:26px 0 34px;}
+.bob,.bob2{animation:none;}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}
+.lede{text-wrap:balance;}
+.trick .stage{flex:1;display:grid;align-items:center;}
+.trick p.why{margin-top:0;}
+@media (min-width:860px){.trick p.why{min-height:3em;}}
+
+/* ===== отличия этой страницы ===== */
+.bub.in .ru,.bub.me .ru,.chat .bub.me .ru{color:rgba(255,255,255,.78);}
+.brand .mark{border-radius:9px;}
+.sticky-m{grid-template-columns:1fr 1fr;gap:16px 14px;max-width:600px;}
+.sticky-m .who{grid-column:1/-1;justify-self:center;width:232px;margin:0 0 6px;background:#fff;padding:7px;border-radius:24px;box-shadow:var(--sh-lg);}
+.who img{display:block;width:100%;height:auto;border-radius:18px;}
+.sticky-m .note{margin:0;min-height:96px;font-size:20px;}
+@media (min-width:760px){.sticky-m{grid-template-columns:1fr 320px 1fr;gap:34px 30px;max-width:920px;}.sticky-m .who{grid-column:2;grid-row:1/span 2;width:320px;margin:0;}.sticky-m .note{min-height:150px;align-self:center;font-size:23px;}}
+.word small{display:block;font-family:var(--sans);font-size:11.5px;font-weight:600;color:var(--muted);line-height:1.25;}
+.word{text-align:center;}
+.sum{width:fit-content;color:var(--ink);font-size:15px;}
+.road{display:block;width:100%;height:auto;border-radius:10px;}
+.recp{max-width:170px;margin:0 auto;}
+.map{padding:16px 12px;max-width:760px;margin-left:auto;margin-right:auto;}
+.wk{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;}
+.wk div{aspect-ratio:1/1.15;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-size:12.5px;font-weight:700;background:var(--blue-soft);color:var(--blue-d);transition:transform .2s;}
+.wk div:hover{transform:translateY(-4px);}
+.wk svg{width:20px;height:20px;}
+.wk .p{background:var(--yellow);color:#3d3410;}.wk .r{background:var(--green-soft);color:#0b6a47;}
+@media (min-width:760px){.map{padding:26px;}.wk{gap:10px;}.wk div{aspect-ratio:1/1;font-size:15px;}.wk svg{width:28px;height:28px;}}
+.lg{display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:center;margin-top:14px;font-size:13.8px;font-weight:600;color:var(--ink-2);}
+.lg span{display:inline-flex;align-items:center;gap:7px;}
+.lg i{width:13px;height:13px;border-radius:4px;background:#b9d0ff;}.lg .p i{background:var(--yellow-d);}.lg .r i{background:#8fd9b9;}
+.lg svg{width:18px;height:18px;color:var(--blue);}
+.steps3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px;}
+.steps3 span{background:var(--panel);border-radius:12px;padding:10px 4px;text-align:center;font-size:15px;font-weight:800;letter-spacing:-.02em;}
+.line{display:block;width:100%;height:auto;}
+.fin .recp>rect:first-child{stroke:#55627f;stroke-width:3;}
+.prow.in{cursor:default;}
+.prow.in .amt{display:inline-flex;color:var(--green);}
+.prow.in svg{width:22px;height:22px;}
+.grow .ph-de span{text-align:center;}
+</style>
+</head>
+<body>
+
+<nav class="nav" id="nav" aria-label="Шапка">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#E30A17"/><path d="M32 12 14 52h8l3-8h14l3 8h8zm0 16 5 12H27z" fill="#fff"/></svg>Alterna Turkish</a>
+    <div class="nav-links"><a href="#priemy">Приемы</a><a href="#platforma">Платформа</a><a href="#otzyvy">Отзывы</a><a href="#tarif">Тариф</a></div>
+    <a class="btn btn-navy btn-sm" href="#platforma">Платформа</a>
+  </div>
+</nav>
+
+<main id="top">
+<section class="sec" id="hero" data-name="Первый экран">
+  <div class="wrap"><div class="hero">
+    <div class="hero-in">
+      <h1><span class="l" data-w>Турецкий понимаешь?</span> <span class="l thin" data-w>Пора отвечать</span></h1>
+      <p class="lede">Четыре приема из рилса, с которыми турецкий выходит из головы наружу.</p>
+      <div class="btn-row"><a class="btn btn-blue btn-lg down" href="#priemy">Показать приемы <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a></div>
+    </div>
+    <div class="note n1" aria-hidden="true">каждое слово знакомо</div>
+    <div class="note n2" aria-hidden="true">а рот пока против</div>
+    <div class="talk" id="talk">
+      <svg class="geroy" viewBox="6 14 108 136" role="img" aria-label="Парень слушает вопрос на турецком и подбирает ответ"><g class="g-geroy"><circle cx="34.500" cy="64" r="5.500" fill="#dca67d"/><circle cx="85.500" cy="64" r="5.500" fill="#dca67d"/><path d="M11 150c0-29 19-41 49-41s49 12 49 41Z" fill="#12a06a"/><path d="M50 88h20v18c0 6-4 10-10 10s-10-4-10-10Z" fill="#dca67d"/><path d="M47 107 60 123l13-16 8 5-12 17-9-7-9 7-12-17Z" fill="#fff"/><ellipse cx="60" cy="62" rx="25" ry="30" fill="#f0c19c"/><g fill="#1d1715"><circle cx="38" cy="43" r="9"/><circle cx="48" cy="33" r="10"/><circle cx="61" cy="30" r="11"/><circle cx="74" cy="34" r="10"/><circle cx="82" cy="44" r="9"/><circle cx="54" cy="41" r="7"/><circle cx="68" cy="42" r="7"/></g><path d="M44 54q6-3 11 0M65 54q6-3 11 0" stroke="#1d1715" stroke-width="3" fill="none" stroke-linecap="round"/><g class="eyes" fill="#22182e"><circle cx="50" cy="62" r="3"/><circle cx="70" cy="62" r="3"/></g><circle cx="43" cy="71" r="4" fill="#f3ab92" opacity=".7"/><circle cx="77" cy="71" r="4" fill="#f3ab92" opacity=".7"/><path class="mouth" d="M52 76h16" fill="none" stroke="#a2453f" stroke-width="3.200" stroke-linecap="round"/></g></svg>
+      <div class="talk-b">
+        <div class="bub in" lang="tr">Buraları sevdin mi?<span class="ru" lang="ru">Тебе тут нравится?</span></div>
+        <div class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>вопрос понятен</div>
+        <div class="bub" id="dots" aria-hidden="true"><span class="typing"><i></i><i></i><i></i></span></div>
+        <div class="bub me" id="ans" lang="tr">Şey… evet.<span class="ru" lang="ru">Ну… да.</span></div>
+      </div>
+      <div class="levels" aria-hidden="true">
+        <div class="lv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 4-3.6 5-3.6 8.4A3.4 3.4 0 0 1 8 19M9.5 9.5a2.5 2.5 0 0 1 5 0"/></svg>Уши<div class="bar"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i></div></div>
+        <div class="lv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H11l-5 4v-4H4z"/></svg>Рот<div class="bar"><i class="r"></i><i></i><i></i><i></i><i></i></div></div>
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<section class="sec" id="priemy" data-name="Четыре приема">
+  <div class="wrap"><div class="panel"><div class="inner wide">
+    <h2 class="center" data-w>Бери любой из четырех</h2>
+    <div class="four">
+
+      <article class="trick" id="t1">
+        <div class="t-head"><span class="t-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="15" rx="6"/><path d="M8 21.5h8M12 17.5v4M9.5 8.5 12 6"/></svg></span><h3>Зеркало вместо собеседника</h3></div>
+        <div class="stage"><div class="row"><svg class="mirror" viewBox="0 0 160 200" aria-hidden="true"><defs><clipPath id="mc1"><rect x="14" y="12" width="132" height="160" rx="62"/></clipPath></defs><rect x="10" y="8" width="140" height="168" rx="66" fill="#fff"/><g clip-path="url(#mc1)"><rect x="14" y="12" width="132" height="160" fill="#dcebff"/><path d="M14 60 70 12H96L14 84Z" fill="#fff" opacity=".7"/><g transform="translate(20 38)"><g class="g-geroy"><circle cx="34.500" cy="64" r="5.500" fill="#dca67d"/><circle cx="85.500" cy="64" r="5.500" fill="#dca67d"/><path d="M11 150c0-29 19-41 49-41s49 12 49 41Z" fill="#12a06a"/><path d="M50 88h20v18c0 6-4 10-10 10s-10-4-10-10Z" fill="#dca67d"/><path d="M47 107 60 123l13-16 8 5-12 17-9-7-9 7-12-17Z" fill="#fff"/><ellipse cx="60" cy="62" rx="25" ry="30" fill="#f0c19c"/><g fill="#1d1715"><circle cx="38" cy="43" r="9"/><circle cx="48" cy="33" r="10"/><circle cx="61" cy="30" r="11"/><circle cx="74" cy="34" r="10"/><circle cx="82" cy="44" r="9"/><circle cx="54" cy="41" r="7"/><circle cx="68" cy="42" r="7"/></g><path d="M44 54q6-3 11 0M65 54q6-3 11 0" stroke="#1d1715" stroke-width="3" fill="none" stroke-linecap="round"/><g class="eyes" fill="#22182e"><circle cx="50" cy="62" r="3"/><circle cx="70" cy="62" r="3"/></g><circle cx="43" cy="71" r="4" fill="#f3ab92" opacity=".7"/><circle cx="77" cy="71" r="4" fill="#f3ab92" opacity=".7"/><ellipse class="mouth" cx="60" cy="75" rx="7.500" ry="6" fill="#a2453f"/></g></g></g><rect x="10" y="8" width="140" height="168" rx="66" fill="none" stroke="#d8dade" stroke-width="7"/><rect class="ring" x="10" y="8" width="140" height="168" rx="66" fill="none" stroke="#1d6df5" stroke-width="7" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="0"/><rect x="24" y="184" width="112" height="9" rx="4.500" fill="#0f1421"/></svg>
+          <div class="col"><div class="clock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg><span id="t1clock">3:00</span></div><div class="ph-de" lang="tr">Ee, günün nasıl geçti?<span lang="ru">Ну, как прошел твой день?</span></div><div class="ph-de" lang="tr">Anlat bakalım!<span lang="ru">Ну-ка, рассказывай!</span></div></div></div></div>
+        <p class="why"><b>Засеки три минуты и говори с собой, как с приятелем.</b> Зеркало не перебивает и не переходит на русский.</p>
+      </article>
+
+      <article class="trick" id="t2">
+        <div class="t-head"><span class="t-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 16a5 5 0 1 1 1-9.9A6 6 0 0 1 19 9a3.6 3.6 0 0 1-1 7zM8 20h.01M5 22h.01"/></svg></span><h3>Отвечай молча</h3></div>
+        <div class="stage"><div class="row flip"><div class="col"><div class="ph-de" lang="tr">Ne güzel haber!<span lang="ru">Какая хорошая новость!</span></div><div class="ph-de" lang="tr">Bence de.<span lang="ru">Я тоже так думаю.</span></div><div class="ph-de" lang="tr">Bunu bir deneyeyim.<span lang="ru">Попробую-ка и я.</span></div></div>
+          <div class="phone"><div class="scr"><svg viewBox="0 0 90 154" role="img" aria-label="Рилс на экране телефона: воздушный шар над горами"><rect width="90" height="154" fill="#ffe3c4"/><circle cx="20" cy="30" r="10" fill="#fff"/><path d="M0 122l18-34 10 18 16-30 18 34 12-18 16 30v32H0z" fill="#c98d5c"/><path d="M0 130q44-14 90 2v22H0z" fill="#8a5a2b"/><path d="M52 24a21 21 0 0 1 21 21c0 13-12 22-16 30H47c-4-8-16-17-16-30a21 21 0 0 1 21-21z" fill="#e0484d"/><path d="M52 24c-8 4-10 12-10 21 0 12 5 22 7 30h6c2-8 7-18 7-30 0-9-2-17-10-21z" fill="#fff"/><rect x="46" y="80" width="12" height="9" rx="2" fill="#6b3f1d"/><path d="M48 75v5M56 75v5" stroke="#6b3f1d" stroke-width="1.600"/><g class="heart"><path d="M76 112c-8-6-10-10-7-13 3-2 6 0 7 2 1-2 4-4 7-2 3 3 1 7-7 13z" fill="#e0484d"/></g><rect x="8" y="132" width="46" height="5" rx="2.500" fill="#fff"/><rect x="8" y="141" width="30" height="5" rx="2.500" fill="#fff" opacity=".6"/></svg></div></div></div></div>
+        <p class="why"><b>На каждый пост и сообщение отвечай мысленно.</b> По-турецки и целой фразой, хоть из двух слов.</p>
+      </article>
+
+      <article class="trick" id="t3">
+        <div class="t-head"><span class="t-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7M5.5 9.5V20h13V9.5M9.5 20v-6h5v6"/></svg></span><h3>Озвучивай дом</h3></div>
+        <div class="stage house"><svg class="room" id="room" viewBox="0 0 320 150" role="img" aria-label="Кухня: губка моет чайный стакан, книга едет на полку, зарядка нашлась под подушкой">
+<rect width="320" height="150" fill="#e8f0ff"/><rect y="118" width="320" height="32" fill="#cfdcf3"/>
+<rect x="8" y="84" width="92" height="36" rx="5" fill="#fff" stroke="#c5d3ec" stroke-width="2"/><rect x="2" y="78" width="104" height="9" rx="4" fill="#0f1421"/>
+<ellipse cx="50" cy="75" rx="27" ry="4.500" fill="#fff" stroke="#b7c8e8" stroke-width="2.600"/><path d="M36 26h28q2 10-3 19 6 8 2 19-2 8-13 8t-13-8q-4-11 2-19-5-9-3-19z" fill="#fff" stroke="#b7c8e8" stroke-width="3"/><g class="dirt"><path d="M38.500 47h23q3 8 0 16-3 6-11.500 6t-11.500-6q-3-8 0-16z" fill="#b5401f"/></g>
+<g class="sponge"><rect x="62" y="50" width="30" height="18" rx="5" fill="#ffd23f"/><rect x="62" y="50" width="30" height="7" rx="3.5" fill="#12a06a"/></g>
+<g class="foam" fill="#fff" stroke="#9dbcff" stroke-width="1.6"><circle cx="38" cy="32" r="5"/><circle cx="72" cy="28" r="4"/><circle cx="84" cy="40" r="3"/></g>
+<rect x="124" y="46" width="78" height="7" rx="3" fill="#8a5a2b"/><rect x="130" y="20" width="9" height="26" rx="2" fill="#e0484d"/><rect x="141" y="16" width="11" height="30" rx="2" fill="#1d6df5"/>
+<rect x="128" y="96" width="70" height="6" rx="3" fill="#8a5a2b"/><path d="M136 102v20M190 102v20" stroke="#8a5a2b" stroke-width="5"/>
+<g class="book" transform="translate(0 0)"><rect x="158" y="36" width="34" height="10" rx="2.5" fill="#7a5af8"/><rect x="160" y="43" width="30" height="2.4" fill="#fff"/></g>
+<rect x="222" y="66" width="92" height="42" rx="13" fill="#12a06a"/><rect x="214" y="92" width="104" height="30" rx="10" fill="#0d8256"/>
+<g class="charger"><path d="M268 96q22 26 34-2" stroke="#0b0c0e" stroke-width="3.4" fill="none" stroke-linecap="round"/><rect x="255" y="84" width="18" height="18" rx="4" fill="#fff" stroke="#0b0c0e" stroke-width="2.6"/><path d="M260 84v-6M268 84v-6" stroke="#0b0c0e" stroke-width="3" stroke-linecap="round"/></g>
+<g class="pillow"><rect x="226" y="64" width="36" height="32" rx="9" fill="#ffe873" transform="rotate(-14 244 80)"/></g></svg><div class="do3"><div class="ph-de" lang="tr">Bunu yıkamam lazım.<span lang="ru">Это надо помыть.</span></div><div class="ph-de" lang="tr">Bunu şuraya koyayım.<span lang="ru">Положу-ка это вон туда.</span></div><div class="ph-de" lang="tr">Şarj aletim nerede?<span lang="ru">Где моя зарядка?</span></div></div></div>
+        <p class="why"><b>Стакан, книга, зарядка:</b> что в руках, о том и говори. Турецкий привыкает к твоему голосу.</p>
+      </article>
+
+      <article class="trick" id="t4">
+        <div class="t-head"><span class="t-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M12 8v8M9 13l3 3 3-3"/></svg></span><h3>Реплика под рилсом</h3></div>
+        <div class="stage"><div class="row"><div class="phone"><div class="scr"><div class="feed" role="img" aria-label="Лента рилсов: кот, цветок в кружке, рецепт, мужчина с советом"><svg viewBox="0 0 90 154" aria-hidden="true"><rect width="90" height="154" fill="#ffe873"/><rect y="112" width="90" height="42" fill="#f2a024"/><rect x="12" y="92" width="66" height="8" rx="3" fill="#8a5a2b"/><g class="cat"><ellipse cx="46" cy="76" rx="20" ry="16" fill="#33373f"/><circle cx="32" cy="58" r="13" fill="#33373f"/><path d="M21 50l2-13 9 8zM43 50l-2-13-9 8z" fill="#33373f"/><circle cx="28" cy="57" r="2.4" fill="#ffe873"/><circle cx="37" cy="57" r="2.4" fill="#ffe873"/><path d="M64 78q16-4 12-24" stroke="#33373f" stroke-width="6" fill="none" stroke-linecap="round"/></g><path d="M62 112l3 16h12l3-16z" fill="#e0484d"/></svg><svg viewBox="0 0 90 154" aria-hidden="true"><rect width="90" height="154" fill="#e4f6ee"/><rect y="118" width="90" height="36" fill="#12a06a"/><path d="M45 92V52M45 70q-20 0-22-20 20 0 22 20M45 62q18 0 20-22-20 2-20 22" stroke="#0b6a47" stroke-width="4" fill="#35c48d" stroke-linejoin="round"/><path d="M26 90h38l-4 30H30z" fill="#1d6df5"/><path d="M64 96q13 0 11 10-2 8-13 7" stroke="#1d6df5" stroke-width="5" fill="none"/></svg><svg viewBox="0 0 90 154" aria-hidden="true"><rect width="90" height="154" fill="#fdecec"/><rect y="106" width="90" height="48" fill="#33373f"/><path d="M14 88h50v10q0 9-9 9H23q-9 0-9-9z" fill="#0b0c0e"/><rect x="62" y="89" width="24" height="6" rx="3" fill="#8a5a2b"/><ellipse cx="39" cy="86" rx="20" ry="7" fill="#fff"/><circle cx="39" cy="84" r="6" fill="#f2a024"/><g stroke="#e0484d" stroke-width="3.4" fill="none" stroke-linecap="round"><path d="M28 70q-6-7 0-14t0-14M40 66q-6-7 0-14t0-14M52 70q-6-7 0-14t0-14"/></g></svg><svg viewBox="0 0 90 154" aria-hidden="true"><rect width="90" height="154" fill="#efeaff"/><path d="M8 154c0-34 16-46 37-46s37 12 37 46z" fill="#7a5af8"/><rect x="36" y="88" width="18" height="26" rx="8" fill="#e0a981"/><ellipse cx="45" cy="72" rx="21" ry="25" fill="#f0c19c"/><path d="M23 68q-1-28 22-28t22 28q-5-12-22-12T23 68z" fill="#6b3f1d"/><path d="M30 82q15 22 30 0v8q-3 12-15 12t-15-12z" fill="#6b3f1d"/><circle cx="37" cy="72" r="2.6"/><circle cx="53" cy="72" r="2.6"/><path d="M40 85h10" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/></svg></div></div></div>
+          <div class="col"><div class="ph-de" lang="tr">Çok komik!<span lang="ru">Очень смешно!</span></div><div class="ph-de" lang="tr">Güzel fikir.<span lang="ru">Хорошая идея.</span></div><div class="ph-de" lang="tr">Bunu denemem lazım.<span lang="ru">Мне надо это попробовать.</span></div><div class="ph-de" lang="tr">Adam haklı.<span lang="ru">А он прав.</span></div></div></div></div>
+        <p class="why"><b>Прежде чем листать дальше, скажи одну фразу.</b> Десять рилсов, десять реплик.</p>
+      </article>
+    </div>
+  </div></div></div>
+</section>
+
+<section class="sec" id="platforma" data-name="Реклама платформы">
+  <div class="wrap"><div class="ad"><div class="inner">
+    <div class="stack center">
+      <h2 data-w>Твоя остановка следующая</h2>
+      <p class="lede">Представь: едешь в долмуше, кнопки нет. Чтобы выйти, надо сказать водителю вслух.</p>
+    </div>
+    <div class="ba">
+      <article class="white bac no" id="do"><h3>Сейчас: едешь мимо</h3><div class="stage house"><div><svg class="road" id="doroad" viewBox="0 0 320 132" role="img" aria-label="Долмуш проехал нужную остановку"><rect width="320" height="132" fill="#dff1ff"/><circle cx="286" cy="24" r="12" fill="#ffe873"/><g fill="#fff"><rect x="26" y="18" width="46" height="11" rx="5.500"/><rect x="40" y="11" width="22" height="14" rx="7"/></g><path d="M0 96V66h22V52h26v20h24V44h30v28h22V58h28v14h26V48h30v24h24V56h28v16h26V62h34v34Z" fill="#bcd9ee"/><rect y="94" width="320" height="38" fill="#565d6b"/><path d="M0 114h320" stroke="#fff" stroke-width="3" stroke-dasharray="18 14"/><rect y="90" width="320" height="6" fill="#d9dde3"/><g class="stopd"><rect x="96" y="36" width="4" height="56" fill="#0f1421"/><rect x="85" y="26" width="26" height="26" rx="6" fill="#1d6df5"/><path d="M93 32.500h4.500a6.500 6.500 0 0 1 0 13h-4.500z" fill="none" stroke="#fff" stroke-width="3.200" stroke-linejoin="round"/></g><g class="bus" transform="translate(198 0)"><path d="M6 58q0-10 10-10h62q9 0 14 8l9 15q3 4 3 9v20H6z" fill="#fff" stroke="#0f1421" stroke-width="2.600" stroke-linejoin="round"/><path d="M6 82h98v18H6z" fill="#1d6df5"/><g fill="#bfe0ff" stroke="#0f1421" stroke-width="2"><rect x="13" y="55" width="18" height="18" rx="3"/><rect x="35" y="55" width="18" height="18" rx="3"/><path d="M80 55h1q4 0 6 4l7 14H80z"/></g><circle cx="22" cy="65" r="4.600" fill="#f0c19c"/><path d="M17.500 64a4.600 4.600 0 0 1 9 0z" fill="#1d1715"/><rect class="hole" x="57" y="54" width="19" height="42" rx="3" fill="#0f1421"/><g><rect x="57" y="54" width="19" height="42" rx="3" fill="#e8f0ff" stroke="#0f1421" stroke-width="2"/><path d="M66.500 55v40" stroke="#0f1421" stroke-width="1.600"/></g><circle cx="27" cy="101" r="9" fill="#0f1421"/><circle cx="27" cy="101" r="3.600" fill="#d9dde3"/><circle cx="84" cy="101" r="9" fill="#0f1421"/><circle cx="84" cy="101" r="3.600" fill="#d9dde3"/></g></svg><div class="clock" style="font-size:16px;margin:12px 0 2px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="3"/><path d="M3 11h18M9 5v6M15 5v6"/><circle cx="7.5" cy="18.5" r="1.8"/><circle cx="16.5" cy="18.5" r="1.8"/></svg>Лишних остановок: <span id="doclock">2</span></div><div class="do3"><div class="ph-de" lang="tr">Şey…<span lang="ru">Эм…</span></div><div class="ph-de" lang="tr">Pardon…<span lang="ru">Извините…</span></div><div class="ph-de end" lang="tr">Neyse, yürürüm.<span lang="ru">Ладно, пешком дойду.</span></div></div></div></div><p class="say">Фраза вертится на языке, а дом уже за окном сзади. <b>Выходишь вместе с кем-нибудь</b> и топаешь обратно.</p></article>
+      <article class="white bac yes" id="posle"><h3>Потом: двери у дома</h3><div class="stage house"><div><svg class="road" id="poroad" viewBox="0 0 320 132" role="img" aria-label="Долмуш стоит на нужной остановке, пассажир вышел и машет"><rect width="320" height="132" fill="#dff1ff"/><circle cx="286" cy="24" r="12" fill="#ffe873"/><g fill="#fff"><rect x="26" y="18" width="46" height="11" rx="5.500"/><rect x="40" y="11" width="22" height="14" rx="7"/></g><path d="M0 96V66h22V52h26v20h24V44h30v28h22V58h28v14h26V48h30v24h24V56h28v16h26V62h34v34Z" fill="#bcd9ee"/><rect y="94" width="320" height="38" fill="#565d6b"/><path d="M0 114h320" stroke="#fff" stroke-width="3" stroke-dasharray="18 14"/><rect y="90" width="320" height="6" fill="#d9dde3"/><g class="stopd"><rect x="226" y="36" width="4" height="56" fill="#0f1421"/><rect x="215" y="26" width="26" height="26" rx="6" fill="#1d6df5"/><path d="M223 32.500h4.500a6.500 6.500 0 0 1 0 13h-4.500z" fill="none" stroke="#fff" stroke-width="3.200" stroke-linejoin="round"/></g><g class="bus" transform="translate(92 0)"><path d="M6 58q0-10 10-10h62q9 0 14 8l9 15q3 4 3 9v20H6z" fill="#fff" stroke="#0f1421" stroke-width="2.600" stroke-linejoin="round"/><path d="M6 82h98v18H6z" fill="#1d6df5"/><g fill="#bfe0ff" stroke="#0f1421" stroke-width="2"><rect x="13" y="55" width="18" height="18" rx="3"/><rect x="35" y="55" width="18" height="18" rx="3"/><path d="M80 55h1q4 0 6 4l7 14H80z"/></g><circle cx="22" cy="65" r="4.600" fill="#f0c19c"/><path d="M17.500 64a4.600 4.600 0 0 1 9 0z" fill="#1d1715"/><rect class="hole" x="57" y="54" width="19" height="42" rx="3" fill="#0f1421"/><rect x="54" y="54" width="5" height="42" rx="2" fill="#e8f0ff" stroke="#0f1421" stroke-width="1.600"/><g class="shut" opacity="0"><rect x="57" y="54" width="19" height="42" rx="3" fill="#e8f0ff" stroke="#0f1421" stroke-width="2"/><path d="M66.500 55v40" stroke="#0f1421" stroke-width="1.600"/></g><circle cx="27" cy="101" r="9" fill="#0f1421"/><circle cx="27" cy="101" r="3.600" fill="#d9dde3"/><circle cx="84" cy="101" r="9" fill="#0f1421"/><circle cx="84" cy="101" r="3.600" fill="#d9dde3"/></g><g class="pers"><path d="M247 92V80M257 92V80" stroke="#0f1421" stroke-width="4.600" stroke-linecap="round"/><rect x="243" y="58" width="18" height="25" rx="7" fill="#12a06a"/><path d="M260 63l9-9" stroke="#12a06a" stroke-width="5" stroke-linecap="round"/><circle cx="252" cy="48" r="8.500" fill="#f0c19c"/><path d="M243.5 47a8.500 8.500 0 0 1 17 0q-8-4-17 0z" fill="#1d1715"/><path d="M249 51.500q3 2.600 6 0" stroke="#a2453f" stroke-width="1.800" fill="none" stroke-linecap="round"/></g></svg><div class="clock" style="font-size:16px;margin:12px 0 2px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="3"/><path d="M3 11h18M9 5v6M15 5v6"/><circle cx="7.5" cy="18.5" r="1.8"/><circle cx="16.5" cy="18.5" r="1.8"/></svg>Лишних остановок: <span id="poclock">0</span></div><div class="do3"><div class="ph-de ok" lang="tr">Müsait bir yerde inebilir miyim?<span lang="ru">Можно выйти, где вам удобно остановиться?</span></div><div class="ph-de ok" lang="tr">Durakta inecek var!<span lang="ru">На остановке выходят!</span></div><div class="ph-de ok" lang="tr">Kolay gelsin, iyi günler!<span lang="ru">Легкой работы, хорошего дня!</span></div></div></div></div><p class="say">Водитель тот же, дорога та же. <b>Одна фраза в полный голос,</b> и долмуш тормозит ровно там, где надо.</p></article>
+    </div>
+
+    <div class="blk" id="most">
+      <div class="stack center"><h2 data-w>Одна поездка, две развязки</h2><p class="lede">Я Тимур, живу в Анталье, турецкий выучил сам с нуля до C1. По-моему, выигрывает не смелый, а тот, у кого фраза готова заранее. Для этого и есть Alterna.</p></div>
+      <div class="sticky-m" id="notes"><figure class="who"><img src="assets/img/timur.webp" width="640" height="853" alt="Тимур, автор платформы Alterna Turkish, с ноутбуком" loading="lazy"></figure>
+        <div class="note"><b>2</b>платформы: <span style="white-space:nowrap">A0-A1-A2</span> и <span style="white-space:nowrap">B1-B2-C1</span></div><div class="note"><b>1</b>тест, и видно, где садиться</div><div class="note"><b>6</b>уровней, от A0 до&nbsp;C1</div><div class="note"><b>Aa</b>слова с картинками и транскрипцией</div>
+      </div>
+    </div>
+
+    <div class="blk duo" id="slova">
+      <div class="txt"><h3>Слова не выходят раньше тебя</h3><p>Карточки с интервальным повторением показывают слово снова, пока оно не запомнится. А темы бери из жизни.</p>
+        <div class="sit" role="group" aria-label="Ситуации"><button type="button" class="on" aria-pressed="true" data-de="Bir çay daha alabilir miyim?" data-ru="Можно еще один чай?"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11h16a8 8 0 0 1-5 7.4V20H9v-1.600A8 8 0 0 1 4 11zM9 7q-1.500-2 0-4M14 7q-1.500-2 0-4"/></svg>Еда</button><button type="button" aria-pressed="false" data-de="Bu otobüs merkeze gidiyor mu?" data-ru="Этот автобус идет в центр?"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="3"/><path d="M3 11h18M9 5v6M15 5v6"/><circle cx="7.5" cy="18.5" r="1.8"/><circle cx="16.5" cy="18.5" r="1.8"/></svg>Дорога</button><button type="button" aria-pressed="false" data-de="Saat üçte randevum var." data-ru="У меня запись на три часа."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3v6a5 5 0 0 0 10 0V3M10 14v2a5 5 0 0 0 10 0v-3"/><circle cx="20" cy="11" r="2"/></svg>Врач</button><button type="button" aria-pressed="false" data-de="Kombi çalışmıyor, bakar mısınız?" data-ru="Котел не работает, посмотрите?"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7M5.5 9.5V20h13V9.5M9.5 20v-6h5v6"/></svg>Дом</button></div>
+        <div class="white sit-out" aria-live="polite"><b lang="tr" id="sitDe">Bir çay daha alabilir miyim?</b><span id="sitRu">Можно еще один чай?</span></div>
+      </div>
+      <img class="mock " id="mMac" src="assets/img/mockup-slova.webp" width="1400" height="878" alt="Ноутбук: темы лексики с картинками на платформе Alterna" loading="lazy">
+    </div>
+
+    <div class="blk duo rev" id="frazy">
+      <div class="txt"><h3>Суффиксы по местам</h3>
+        <div class="build" lang="tr"><span class="word k">in<small lang="ru">выйти</small></span><span class="word v">ebil<small lang="ru">мочь</small></span><span class="word ">ir<small lang="ru">время</small></span><span class="word g">mi<small lang="ru">вопрос</small></span><span class="word k">yim<small lang="ru">я</small></span></div>
+        <div class="ph-de sum" lang="tr">İnebilir miyim?<span lang="ru">Можно мне выйти?</span></div>
+        <p>Каждый садится за предыдущим. Грамматика идет по порядку, с объяснением на русском, и такая фраза собирается без разговорника.</p>
+      </div>
+      <img class="mock tel" id="mTel" src="assets/img/mockup-telefon.webp" width="560" height="1148" alt="Телефон: раздел “Грамматика” на платформе Alterna" loading="lazy">
+    </div>
+
+    <div class="blk duo" id="chat">
+      <div class="txt"><h3>Первый слушатель за рулем</h3><p>Живых собеседников на платформе нет, говорю честно. Она готовит тебе слова и фразы, а проверять их едешь в город.</p>
+        <div class="white chat"><div class="chat-h"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="10" fill="#e8f0ff"/><circle cx="16" cy="16" r="9" fill="none" stroke="#1d6df5" stroke-width="3"/><circle cx="16" cy="16" r="2.600" fill="#1d6df5"/><path d="M7.500 15h6M18.500 15h6M16 18.500V25" stroke="#1d6df5" stroke-width="2.600"/></svg>Пример разговора</div><div class="bub" lang="tr">Nerede ineceksiniz?<span class="ru" lang="ru">Где выходите?</span></div><div class="bub me" lang="tr">Eczanenin önünde, lütfen.<span class="ru" lang="ru">У аптеки, пожалуйста.</span></div><div class="bub" lang="tr">Tamam, geldik.<span class="ru" lang="ru">Хорошо, приехали.</span></div></div>
+      </div>
+      <img class="mock " id="mPad" src="assets/img/mockup-glavnaya.webp" width="1400" height="878" alt="Ноутбук: главная страница A0-A1-A2 на платформе Alterna" loading="lazy">
+    </div>
+
+    <div class="blk" id="gaydy">
+      <div class="stack center"><h2 data-w>Загляни в мои гайды</h2><p class="lede">Гайды Тимура про то, что говорят в Турции каждый день.</p></div>
+      <div class="grow" id="grow"><div class="ph-de" lang="tr">Güzel.<span lang="ru">Красиво.</span></div><div class="ph-de" lang="tr"><em>Çok</em> güzel.<span lang="ru">Очень красиво.</span></div><div class="ph-de" lang="tr"><em>Vallahi</em> <em>çok</em> güzel olmuş!<span lang="ru">Честное слово, получилось очень красиво!</span></div></div>
+      <div class="gv3" id="gv"><figure><div class="phone"><video muted loop playsinline preload="none" width="540" height="1168" poster="assets/guides/gid-turkce-kolay-gelsin-1.webp" aria-label="Запись экрана гайда “Kolay gelsin”"><source src="assets/guides/gid-turkce-kolay-gelsin.mp4" type="video/mp4"></video></div><figcaption><b>Kolay gelsin</b>“легкой работы” и что ответить</figcaption></figure><figure><div class="phone"><video muted loop playsinline preload="none" width="540" height="1168" poster="assets/guides/gid-turkce-10-fiil-1.webp" aria-label="Запись экрана гайда “10 глаголов”"><source src="assets/guides/gid-turkce-10-fiil.mp4" type="video/mp4"></video></div><figcaption><b>10 глаголов</b>и 60 фраз из них</figcaption></figure><figure><div class="phone"><video muted loop playsinline preload="none" width="540" height="1168" poster="assets/guides/gid-turkce-kuafor-1.webp" aria-label="Запись экрана гайда “Турецкий в салоне”"><source src="assets/guides/gid-turkce-kuafor.mp4" type="video/mp4"></video></div><figcaption><b>В салоне</b>стрижка, цвет, ногти</figcaption></figure></div>
+    </div>
+
+    <div class="blk" id="karta">
+      <div class="stack center"><h2 data-w>Маршрут уже проложен</h2><p class="lede">Тест уровня скажет, с какой остановки ехать. Дальше ведет дорожная карта.</p></div>
+      <div class="white map"><svg class="line" viewBox="0 0 340 226" role="img" aria-label="Две линии маршрута: A0, A1, A2 и B1, B2, C1"><path d="M34 60H306" stroke="#1d6df5" stroke-width="7" stroke-linecap="round"/><circle cx="34" cy="60" r="11" fill="#fff" stroke="#1d6df5" stroke-width="5"/><text x="34" y="93" text-anchor="middle" font-size="18" font-weight="800" fill="#0b0c0e">A0</text><circle cx="170" cy="60" r="11" fill="#fff" stroke="#1d6df5" stroke-width="5"/><text x="170" y="93" text-anchor="middle" font-size="18" font-weight="800" fill="#0b0c0e">A1</text><circle cx="306" cy="60" r="11" fill="#fff" stroke="#1d6df5" stroke-width="5"/><text x="306" y="93" text-anchor="middle" font-size="18" font-weight="800" fill="#0b0c0e">A2</text><path d="M34 172H306" stroke="#12a06a" stroke-width="7" stroke-linecap="round"/><circle cx="34" cy="172" r="11" fill="#fff" stroke="#12a06a" stroke-width="5"/><text x="34" y="205" text-anchor="middle" font-size="18" font-weight="800" fill="#0b0c0e">B1</text><circle cx="170" cy="172" r="11" fill="#fff" stroke="#12a06a" stroke-width="5"/><text x="170" y="205" text-anchor="middle" font-size="18" font-weight="800" fill="#0b0c0e">B2</text><circle cx="306" cy="172" r="11" fill="#fff" stroke="#12a06a" stroke-width="5"/><text x="306" y="205" text-anchor="middle" font-size="18" font-weight="800" fill="#0b0c0e">C1</text><g id="b1" transform="translate(146 14)"><rect x="0" y="0" width="48" height="27" rx="8" fill="#1d6df5"/><rect x="6" y="5" width="10" height="9" rx="2" fill="#fff"/><rect x="19" y="5" width="10" height="9" rx="2" fill="#fff"/><path d="M32 5h6l5 9H32z" fill="#fff"/><circle cx="13" cy="28" r="5" fill="#0f1421"/><circle cx="36" cy="28" r="5" fill="#0f1421"/></g><g id="b2" transform="translate(146 126)"><rect x="0" y="0" width="48" height="27" rx="8" fill="#12a06a"/><rect x="6" y="5" width="10" height="9" rx="2" fill="#fff"/><rect x="19" y="5" width="10" height="9" rx="2" fill="#fff"/><path d="M32 5h6l5 9H32z" fill="#fff"/><circle cx="13" cy="28" r="5" fill="#0f1421"/><circle cx="36" cy="28" r="5" fill="#0f1421"/></g></svg><div class="lg"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2.500"/><path d="M8 9l1.500 1.500L12 8M8 15.500l1.500 1.500 2.500-2.500M15 9.500h1M15 16h1"/></svg>тест</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c-2-2-5-2.500-9-2v14c4-.500 7 0 9 2 2-2 5-2.500 9-2V4c-4-.500-7 0-9 2zM12 6v14"/></svg>грамматика</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18 7.500 6 12 18M4.600 14h5.800"/><circle cx="17" cy="15" r="3"/><path d="M20 12v6"/></svg>слова</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="13" height="14" rx="2.500"/><path d="M8 3.500h10.500A2.500 2.500 0 0 1 21 6v11"/></svg>карточки</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4zM4 10h16M10 4v16M13 15.500l1.500 1.500 3-3"/></svg>трекер привычек</span></div></div>
+    </div>
+
+    <div class="blk" id="otzyvy">
+      <h2 class="center" data-w>Пишут те, кто уже едет</h2>
+      <div class="revs"><figure class="revcard" style="margin:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H11l-5 4v-4H4z"/></svg><p>“Сразу появилась уверенность и вести диалоги стало легче. Сразу барьер прошел”</p><img src="assets/img/otzyv-barier.webp" width="526" height="515" alt="Скриншот отзыва: понимала, но не говорила, теперь вести диалоги легче" loading="lazy"></figure><figure class="revcard" style="margin:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H11l-5 4v-4H4z"/></svg><p>“Сравнительно недавно я приобрела доступ к площадке Alterna для изучения турецкого языка”</p><img src="assets/img/otzyv-alterna.webp" width="506" height="433" alt="Скриншот отзыва о платформе Alterna" loading="lazy"></figure><figure class="revcard" style="margin:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H11l-5 4v-4H4z"/></svg><p>“Уроки даны в интересном формате”</p><img src="assets/img/otzyv-uroki.webp" width="692" height="452" alt="Скриншот отзыва: уроки даны в интересном формате" loading="lazy"></figure></div>
+    </div>
+
+    <div class="blk" id="tarif">
+      <div class="price"><div class="center"><h2>Проездной на оба маршрута</h2><p style="font-size:15px;color:var(--muted);margin-top:8px">Платишь один раз, доступ навсегда.</p></div>
+        <div class="price-rows">
+          <div class="prow in"><b>A0-A1-A2<small>начинается с нуля</small></b><span class="amt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span></div><div class="prow in"><b>B1-B2-C1<small>если база уже есть</small></b><span class="amt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span></div>
+          <a class="prow best" href="https://app.lava.top/products/2cdbb9f8-e65b-443e-8d2c-4fea4c121e41" target="_blank" rel="noopener"><b>Alterna Turkish, A0–C1<small>обе платформы сразу</small></b><span class="amt">30 €</span></a>
+        </div>
+        <a class="btn btn-blue btn-lg" href="https://app.lava.top/products/2cdbb9f8-e65b-443e-8d2c-4fea4c121e41" target="_blank" rel="noopener">Взять обе платформы <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+
+    <div class="blk" id="voprosy">
+      <h2 class="center" data-w>Вопрос водителю</h2>
+      <div class="faq"><details><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Я знаю только merhaba. Можно?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pl"><path d="M12 5v14M5 12h14"/></svg></summary><p>Можно. Платформа A0-A1-A2 начинается с нуля, а merhaba уже слово.</p></details><details><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>Объяснения на турецком?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pl"><path d="M12 5v14M5 12h14"/></svg></summary><p>На русском. У слов есть картинки и транскрипция.</p></details><details><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.500h2"/></svg>Где все это открывается?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pl"><path d="M12 5v14M5 12h14"/></svg></summary><p>В Notion, на телефоне и ноутбуке. Только раздел “Новая лексика” пока работает с компьютера и с аккаунтом Google.</p></details><details><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H11l-5 4v-4H4z"/></svg>Не знаю, подойдет ли мне. Кого спросить?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="pl"><path d="M12 5v14M5 12h14"/></svg></summary><p>Меня. <a href="https://wa.me/message/RCHLEOGGLZ5OC1" target="_blank" rel="noopener">Напиши в WhatsApp</a> или <a href="https://t.me/timur_turkish" target="_blank" rel="noopener">в Telegram</a></p></details></div>
+    </div>
+
+    <div class="blk fin" id="final">
+      <div style="width:100%;max-width:520px"><svg class="road" id="finroad" viewBox="0 0 320 132" role="img" aria-label="Долмуш открыл двери на остановке"><rect width="320" height="132" fill="#dff1ff"/><circle cx="286" cy="24" r="12" fill="#ffe873"/><g fill="#fff"><rect x="26" y="18" width="46" height="11" rx="5.500"/><rect x="40" y="11" width="22" height="14" rx="7"/></g><path d="M0 96V66h22V52h26v20h24V44h30v28h22V58h28v14h26V48h30v24h24V56h28v16h26V62h34v34Z" fill="#bcd9ee"/><rect y="94" width="320" height="38" fill="#565d6b"/><path d="M0 114h320" stroke="#fff" stroke-width="3" stroke-dasharray="18 14"/><rect y="90" width="320" height="6" fill="#d9dde3"/><g class="stopd"><rect x="226" y="36" width="4" height="56" fill="#0f1421"/><rect x="215" y="26" width="26" height="26" rx="6" fill="#1d6df5"/><path d="M223 32.500h4.500a6.500 6.500 0 0 1 0 13h-4.500z" fill="none" stroke="#fff" stroke-width="3.200" stroke-linejoin="round"/></g><g class="bus" transform="translate(92 0)"><path d="M6 58q0-10 10-10h62q9 0 14 8l9 15q3 4 3 9v20H6z" fill="#fff" stroke="#0f1421" stroke-width="2.600" stroke-linejoin="round"/><path d="M6 82h98v18H6z" fill="#1d6df5"/><g fill="#bfe0ff" stroke="#0f1421" stroke-width="2"><rect x="13" y="55" width="18" height="18" rx="3"/><rect x="35" y="55" width="18" height="18" rx="3"/><path d="M80 55h1q4 0 6 4l7 14H80z"/></g><circle cx="22" cy="65" r="4.600" fill="#f0c19c"/><path d="M17.500 64a4.600 4.600 0 0 1 9 0z" fill="#1d1715"/><rect class="hole" x="57" y="54" width="19" height="42" rx="3" fill="#0f1421"/><rect x="54" y="54" width="5" height="42" rx="2" fill="#e8f0ff" stroke="#0f1421" stroke-width="1.600"/><g class="shut" opacity="0"><rect x="57" y="54" width="19" height="42" rx="3" fill="#e8f0ff" stroke="#0f1421" stroke-width="2"/><path d="M66.500 55v40" stroke="#0f1421" stroke-width="1.600"/></g><circle cx="27" cy="101" r="9" fill="#0f1421"/><circle cx="27" cy="101" r="3.600" fill="#d9dde3"/><circle cx="84" cy="101" r="9" fill="#0f1421"/><circle cx="84" cy="101" r="3.600" fill="#d9dde3"/></g><g class="pers"><path d="M247 92V80M257 92V80" stroke="#0f1421" stroke-width="4.600" stroke-linecap="round"/><rect x="243" y="58" width="18" height="25" rx="7" fill="#12a06a"/><path d="M260 63l9-9" stroke="#12a06a" stroke-width="5" stroke-linecap="round"/><circle cx="252" cy="48" r="8.500" fill="#f0c19c"/><path d="M243.5 47a8.500 8.500 0 0 1 17 0q-8-4-17 0z" fill="#1d1715"/><path d="M249 51.500q3 2.600 6 0" stroke="#a2453f" stroke-width="1.800" fill="none" stroke-linecap="round"/></g></svg></div>
+      <h2 data-w>Двери открыты, говори</h2>
+      <p class="lede">Начни сегодня с зеркала. В долмуше скажешь водителю “iyi günler” (хорошего дня).</p>
+      <a class="btn btn-white btn-lg" href="https://app.lava.top/products/2cdbb9f8-e65b-443e-8d2c-4fea4c121e41" target="_blank" rel="noopener">Взять обе платформы <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div></div></div>
+</section>
+</main>
+
+<footer class="foot"><div class="wrap">Alterna Turkish, турецкий A0–C1<br><a href="https://app.lava.top/products/2cdbb9f8-e65b-443e-8d2c-4fea4c121e41" target="_blank" rel="noopener">Платформа</a> · <a href="https://wa.me/message/RCHLEOGGLZ5OC1" target="_blank" rel="noopener">WhatsApp</a> · <a href="https://t.me/timur_turkish" target="_blank" rel="noopener">Telegram</a></div></footer>
+
+<script src="assets/gsap-bundle.min.js"></script>
+<script>
+(function(){
+"use strict";
+var RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+var MO = !!(window.gsap && window.ScrollTrigger) && !RM;
+var $ = function(s,c){ return (c||document).querySelector(s); };
+var $$ = function(s,c){ return Array.prototype.slice.call((c||document).querySelectorAll(s)); };
+
+var nav = $('#nav');
+addEventListener('scroll', function(){ nav.classList.toggle('stuck', scrollY > 8); }, {passive:true});
+$$('a[href^="#"]').forEach(function(a){ a.addEventListener('click', function(e){
+  var t = $(a.getAttribute('href')); if(!t) return;
+  e.preventDefault(); t.scrollIntoView({behavior: RM ? 'auto' : 'smooth'});
+}); });
+
+/* ситуации: фраза меняется по нажатию */
+var sitDe = $('#sitDe'), sitRu = $('#sitRu');
+$$('.sit button').forEach(function(b){ b.addEventListener('click', function(){
+  $$('.sit button').forEach(function(x){ x.classList.toggle('on', x===b); x.setAttribute('aria-pressed', x===b); });
+  sitDe.textContent = b.dataset.de; sitRu.textContent = b.dataset.ru;
+  if(MO) gsap.fromTo([sitDe,sitRu], {x:18,opacity:0}, {x:0,opacity:1,duration:.35,stagger:.07,overwrite:true});
+}); });
+
+/* записи гайдов: играют только на экране */
+var vids = $$('#gv video');
+vids.forEach(function(v){ v.muted = true; });
+if(!RM && 'IntersectionObserver' in window){
+  var vo = new IntersectionObserver(function(es){ es.forEach(function(e){
+    if(e.isIntersecting){ var p = e.target.play(); if(p) p.catch(function(){}); } else e.target.pause();
+  }); }, {threshold:.35});
+  vids.forEach(function(v){ vo.observe(v); });
+}
+if(!MO) return;
+
+gsap.registerPlugin(ScrollTrigger);
+ScrollTrigger.config({ignoreMobileResize:true});
+var wide = innerWidth >= 860;
+var mmss = function(s){ s = Math.round(s); return Math.floor(s/60)+':'+('0'+s%60).slice(-2); };
+var once = function(t,start){ return {trigger:t, start:start||'top 78%', once:true}; };
+/* вне экрана бесконечные сцены стоят */
+var loopIn = function(tl,t){ tl.pause(); ScrollTrigger.create({trigger:t,start:'top 92%',end:'bottom 5%',onToggle:function(s){ s.isActive ? tl.play() : tl.pause(); }}); };
+
+/* заголовки по словам */
+$$('[data-w]').forEach(function(el){
+  el.innerHTML = el.textContent.trim().split(/[ \n]+/).map(function(w){ return '<span class="w"><span>'+w+'</span></span>'; }).join(' ');
+  var ws = $$('.w>span', el), hero = !!el.closest('h1');
+  gsap.from(ws, {yPercent:115, rotate:hero?5:0, duration:.75, ease:'power3.out', stagger:.07,
+    delay: hero ? (el.classList.contains('thin') ? .3 : .05) : 0, scrollTrigger: hero ? null : once(el,'top 90%')});
+});
+
+/* рот говорит, глаза моргают */
+var speak = function(svg){
+  var m = $('.mouth',svg), e = $('.eyes',svg), tl = gsap.timeline({repeat:-1});
+  if(m.tagName === 'ellipse') tl.to(m,{scaleY:.3,transformOrigin:'50% 50%',duration:.14,repeat:11,yoyo:true,ease:'sine.inOut'},0);
+  tl.to(e,{scaleY:.1,transformOrigin:'50% 50%',duration:.08,repeat:1,yoyo:true},1.2).to({}, {duration:.7});
+  loopIn(tl, svg);
+};
+$$('#t1 .mirror, .talk .geroy').forEach(speak);
+/* волна голосового дышит */
+$$('.recp').forEach(function(s){ loopIn(gsap.timeline().to($$('.wv rect',s),{scaleY:.45,transformOrigin:'50% 50%',duration:.34,stagger:{each:.07,repeat:-1,yoyo:true},ease:'sine.inOut'}),s); });
+
+/* 1. первый экран: вопрос поняла, а ответ застрял */
+gsap.from('.hero .lede, .hero .btn-row', {y:18,opacity:0,duration:.6,delay:.45,stagger:.1});
+gsap.from('.talk .geroy', {y:40,opacity:0,duration:.7,delay:.5,ease:'back.out(1.5)'});
+gsap.from('.levels .lv', {y:20,opacity:0,duration:.5,delay:.8,stagger:.1});
+gsap.from('.lv .f', {scaleX:0,transformOrigin:'0 50%',duration:.3,delay:1.1,stagger:.1});
+gsap.from('.lv .r', {scaleX:0,transformOrigin:'0 50%',duration:.4,delay:1.7});
+gsap.from('.hero .note', {y:-40,opacity:0,duration:.7,delay:1,stagger:.25,ease:'bounce.out'});
+gsap.to('.talk .typing i', {y:-5,duration:.32,repeat:-1,yoyo:true,stagger:.13,ease:'sine.inOut'});
+var talk = gsap.timeline({repeat:-1,repeatDelay:2.6,delay:.7});
+talk.from('.talk .in',{x:30,scale:.7,opacity:0,transformOrigin:'100% 100%',duration:.45,ease:'back.out(1.8)'})
+  .from('.talk .tick',{scale:0,opacity:0,transformOrigin:'100% 50%',duration:.35,ease:'back.out(2.2)'},'+=.35')
+  .from('#dots',{scale:0,opacity:0,transformOrigin:'0 100%',duration:.35,ease:'back.out(2)'},'+=.3')
+  .from('#ans',{scale:0,opacity:0,transformOrigin:'0 100%',duration:.4,ease:'back.out(2)'},'+=1.6');
+loopIn(talk,'#talk');
+
+/* 2. зеркало: рама становится таймером, едет за прокруткой */
+var timer = function(box,clock,from,to,st){
+  box = $(box); var o = {s:from}, c = $(clock);
+  return gsap.timeline({scrollTrigger:st}).fromTo($('.ring',box),{strokeDashoffset:100-from/1.8},{strokeDashoffset:100-to/1.8,ease:'none',duration:1},0)
+    .fromTo(o,{s:from},{s:to,ease:'none',duration:1,onUpdate:function(){ c.textContent = mmss(o.s); }},0);
+};
+timer('#t1','#t1clock',0,180,{trigger:'#t1',start:'top 75%',end:'top 12%',scrub:.6});
+gsap.from('#t1 .ph-de',{x:-34,scale:.6,opacity:0,transformOrigin:'0 50%',duration:.5,stagger:.35,ease:'back.out(1.8)',scrollTrigger:once('#t1','top 55%')});
+
+/* 3. ответы всплывают из телефона, как мысли */
+gsap.from('#t2 .ph-de',{x:90,y:26,scale:.2,opacity:0,transformOrigin:'100% 50%',duration:.6,stagger:.3,ease:'back.out(1.5)',scrollTrigger:once('#t2 .stage')});
+var heart = gsap.timeline({repeat:-1,repeatDelay:.9}).to('#t2 .heart',{scale:1.35,transformOrigin:'50% 50%',duration:.16,repeat:3,yoyo:true});
+loopIn(heart,'#t2');
+
+/* 4. дела по дому: губка, книга и зарядка едут за прокруткой */
+var house = gsap.timeline({defaults:{ease:'none'},scrollTrigger:{trigger:'#t3 .stage',start:'top 78%',end:wide?'top 22%':'top 18%',scrub:.6}});
+house.fromTo('#room .sponge',{x:14,y:8},{keyframes:[{x:-34,y:-14},{x:-4,y:2},{x:-36,y:6},{x:12,y:10}],duration:1},0)
+  .to('#room .dirt',{opacity:0,duration:.5},.35)
+  .fromTo('#room .foam circle',{scale:0,transformOrigin:'50% 50%'},{scale:1,stagger:.12,duration:.3},.35)
+  .fromTo('#room .book',{y:50,x:-18},{keyframes:[{y:-8,x:10},{y:0,x:0}],duration:.9},.9)
+  .fromTo('#room .charger',{y:20,scale:.5,opacity:0,transformOrigin:'50% 100%'},{y:0,scale:1,opacity:1,duration:.6},1.9)
+  .fromTo('#room .pillow',{x:22,y:8},{x:-6,y:0,rotation:-8,transformOrigin:'50% 50%',duration:.6},1.75);
+$$('#t3 .ph-de').forEach(function(p,i){ house.fromTo(p,{opacity:.4,x:-10},{opacity:1,x:0,duration:.35},[.2,1.05,2][i]); });
+
+/* 5. лента листается за прокруткой, к каждому рилсу своя фраза */
+var feed = gsap.timeline({defaults:{ease:'power2.inOut'},scrollTrigger:{trigger:'#t4 .stage',start:'top 74%',end:wide?'top 18%':'top 14%',scrub:.5}});
+$$('#t4 .ph-de').forEach(function(p,i){
+  if(i) feed.to('#t4 .feed',{yPercent:-25*i,duration:.6});
+  feed.fromTo(p,{opacity:.38,x:12},{opacity:1,x:0,duration:.4},i?'>-.25':0);
+});
+
+/* реклама. До: долмуш проезжает остановку */
+gsap.from('#do',{y:50,rotate:-2,opacity:0,duration:.7,scrollTrigger:once('#do','top 88%')});
+var o1 = {s:0};
+gsap.timeline({scrollTrigger:once('#do .stage','top 70%')})
+  .fromTo('#doroad .bus',{x:-100},{x:198,duration:2.2,ease:'power1.inOut'},0)
+  .fromTo(o1,{s:0},{s:2,duration:1.2,ease:'none',onUpdate:function(){ $('#doclock').textContent = Math.round(o1.s); }},1)
+  .to('#doroad .stopd',{keyframes:{rotation:[0,9,-6,3,0]},transformOrigin:'50% 100%',duration:.6},1.2)
+  .from('#do .ph-de',{scale:0,opacity:0,transformOrigin:'0 50%',duration:.4,stagger:.75,ease:'back.out(1.8)'},.1)
+  .to('#do .clock',{keyframes:{x:[0,-6,6,-4,4,0]},duration:.45},2.2);
+/* После: долмуш тормозит у остановки за прокруткой */
+var arrive = function(id,tr){ return gsap.timeline({scrollTrigger:tr})
+  .fromTo(id+' .bus',{x:-100},{x:92,ease:'power2.out',duration:.6},0)
+  .fromTo(id+' .shut',{opacity:1},{opacity:0,duration:.08},.62)
+  .fromTo(id+' .pers',{x:-84,scale:.4,opacity:0,transformOrigin:'50% 100%'},{x:0,scale:1,opacity:1,duration:.3},.68); };
+var o2 = {s:2};
+arrive('#poroad',{trigger:'#posle',start:'top 72%',end:'top 22%',scrub:.6})
+  .fromTo(o2,{s:2},{s:0,ease:'none',duration:.6,onUpdate:function(){ $('#poclock').textContent = Math.round(o2.s); }},0)
+  .fromTo('#posle .ph-de',{scale:.5,opacity:0,y:20,transformOrigin:'0 50%'},{scale:1,opacity:1,y:0,duration:.25,stagger:.28},.08);
+
+/* мост: стикеры прилетают к фото */
+var notes = gsap.timeline({scrollTrigger:once('#notes','top 72%')});
+notes.from('#notes .who',{scale:.6,opacity:0,duration:.6,ease:'back.out(1.6)'},0);
+$$('#notes .note').forEach(function(n,i){
+  notes.from(n,{x:i%2?170:-170,y:-70,rotation:i%2?50:-50,scale:1.5,opacity:0,duration:.55,ease:'power3.in'},.3+i*.26);
+  var b = $('[data-count]',n); if(!b) return;
+  var c = {v:0}, to = +b.dataset.count;
+  notes.to(c,{v:to,duration:1,ease:'power2.out',onStart:function(){ b.textContent='0'; },onUpdate:function(){ b.textContent = Math.round(c.v); }},.8+i*.26);
+});
+
+/* мокапы: планшет въезжает сбоку, крышка ноутбука встает, телефон качается */
+gsap.from('#mPad',{x:wide?160:60,rotate:8,ease:'none',scrollTrigger:{trigger:'#mPad',start:'top 98%',end:'top 48%',scrub:.6}});
+gsap.from('.sit button',{y:26,scale:.6,opacity:0,duration:.4,stagger:.08,ease:'back.out(2)',clearProps:'all',scrollTrigger:once('.sit','top 88%')});
+gsap.from('#mMac',{rotateX:-34,scale:.82,y:24,transformPerspective:1400,transformOrigin:'50% 100%',ease:'none',scrollTrigger:{trigger:'#mMac',start:'top 98%',end:'top 52%',scrub:.6}});
+$$('#frazy .word').forEach(function(w,i){
+  gsap.from(w,{x:[60,-70,90,-110,40][i],y:[-50,60,-40,50,-60][i],rotate:[14,-18,10,-12,20][i],opacity:0,duration:.8,delay:i*.12,ease:'back.out(1.3)',scrollTrigger:once('#frazy .build','top 88%')});
+});
+gsap.fromTo('#mTel',{y:46,rotate:-5},{y:-26,rotate:3,ease:'none',scrollTrigger:{trigger:'#mTel',start:'top bottom',end:'bottom top',scrub:.8}});
+gsap.from('.chat .bub',{scale:.3,opacity:0,transformOrigin:function(i){ return i===1?'100% 100%':'0 100%'; },duration:.45,stagger:.7,ease:'back.out(1.6)',scrollTrigger:once('.chat','top 74%')});
+
+/* фраза обрастает частицами, телефоны раскладываются веером */
+var grow = gsap.timeline({scrollTrigger:once('#grow','top 82%')});
+$$('#grow .ph-de').forEach(function(p,i){ grow.from(p,{y:-34,opacity:0,duration:.4},i*.55); if(i) grow.from($$('em',p),{scale:0,duration:.35,ease:'back.out(3)',stagger:.12,display:'inline-block'},i*.55+.2); });
+var figs = $$('#gv figure');
+gsap.from(figs[0],{y:70,scale:.86,opacity:0,duration:.8,ease:'power3.out',scrollTrigger:once(figs[0],'top 90%')});
+gsap.from(figs[1],{x:wide?220:60,rotate:8,opacity:0,duration:.8,ease:'power3.out',scrollTrigger:once(figs[1],'top 92%')});
+gsap.from(figs[2],{x:wide?-220:-60,rotate:-8,opacity:0,duration:.8,ease:'power3.out',scrollTrigger:once(figs[2],'top 92%')});
+
+/* карта открывается, как складной план */
+gsap.from('.map',{scaleX:.25,rotateY:35,transformPerspective:1000,opacity:0,duration:.9,ease:'power3.out',scrollTrigger:once('.map','top 86%')});
+gsap.timeline({defaults:{ease:'none'},scrollTrigger:{trigger:'.map',start:'top 70%',end:'bottom 55%',scrub:.6}}).fromTo('#b1',{x:10},{x:282,duration:1},0).fromTo('#b2',{x:10},{x:282,duration:1},.9);
+/* отзывы сдаются, как карточки */
+$$('.revcard').forEach(function(c,i){ gsap.from(c,{y:60,rotate:i%2?6:-6,opacity:0,duration:.6,delay:wide?i*.14:0,ease:'back.out(1.4)',clearProps:'transform',scrollTrigger:once(c,'top 92%')}); });
+gsap.from('.prow',{x:-60,opacity:0,duration:.45,stagger:.12,clearProps:'transform,opacity',scrollTrigger:once('.price-rows','top 88%')});
+gsap.from('.faq details',{rotateX:-70,transformPerspective:700,transformOrigin:'50% 0',opacity:0,duration:.45,stagger:.1,clearProps:'transform',scrollTrigger:once('.faq','top 88%')});
+$$('.faq details').forEach(function(d){ d.addEventListener('toggle',function(){ if(d.open) gsap.from($('p',d),{y:-10,opacity:0,duration:.3}); ScrollTrigger.refresh(); }); });
+arrive('#finroad',{trigger:'#final',start:'top 85%',end:'top 35%',scrub:.6});
+addEventListener('load',function(){ ScrollTrigger.refresh(); });
+if(document.fonts) document.fonts.ready.then(function(){ ScrollTrigger.refresh(); });
+})();
+</script>
+</body>
+</html>
