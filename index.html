@@ -623,6 +623,7 @@ h1 .w>span,h2 .w>span{display:inline-block;}
 @media (min-width:700px){.revs{grid-template-columns:repeat(3,1fr);align-items:start;}}
 .prow b{white-space:nowrap;}.prow small{white-space:normal;}
 </style>
+<style>@media(min-width:760px){.sticky-m{grid-template-columns:1fr 1fr;gap:26px 30px;max-width:720px}}</style>
 </head>
 <body>
 
@@ -719,7 +720,7 @@ h1 .w>span,h2 .w>span{display:inline-block;}
 
     <div class="blk" id="most">
       <div class="stack center"><h2 data-w>Одна поездка, две развязки</h2><p class="lede">Я Тимур, живу в Анталье, турецкий выучил сам с нуля до C1. По-моему, выигрывает не смелый, а тот, у кого фраза готова заранее. Для этого и есть Alterna.</p></div>
-      <div class="sticky-m" id="notes"><figure class="who"><img src="assets/img/timur.webp" width="640" height="853" alt="Тимур, автор платформы Alterna Turkish, с ноутбуком" loading="lazy"></figure>
+      <div class="sticky-m" id="notes">
         <div class="note"><b>2</b>платформы: <span style="white-space:nowrap">A0-A1-A2</span> и <span style="white-space:nowrap">B1-B2-C1</span></div><div class="note"><b>1</b>тест, и видно, где садиться</div><div class="note"><b>6</b>уровней, от A0 до&nbsp;C1</div><div class="note"><b>Aa</b>слова с картинками и транскрипцией</div>
       </div>
     </div>
@@ -920,7 +921,6 @@ arrive('#poroad',{trigger:'#posle',start:'top 72%',end:'top 22%',scrub:.6})
 
 /* мост: стикеры прилетают к фото */
 var notes = gsap.timeline({scrollTrigger:once('#notes','top 72%')});
-notes.from('#notes .who',{scale:.6,opacity:0,duration:.6,ease:'back.out(1.6)'},0);
 $$('#notes .note').forEach(function(n,i){
   notes.from(n,{x:i%2?170:-170,y:-70,rotation:i%2?50:-50,scale:1.5,opacity:0,duration:.55,ease:'power3.in'},.3+i*.26);
   var b = $('[data-count]',n); if(!b) return;
